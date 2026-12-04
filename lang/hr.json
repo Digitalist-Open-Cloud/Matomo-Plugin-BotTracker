@@ -1,6 +1,12 @@
 {
     "BotTracker": {
-        "BotKeyword": "Ključna riječ",
+        "AddNewBots": "Dodaj nove botove",
+        "Added": "dodano",
+        "BotActive": "Aktivan",
+        "BotCount": "Broj posjeta",
+        "BotId": "ID bota",
+        "BotKeyword": "Ključna riječ (agent korisnika)",
+        "BotLastVisit": "Zadnja posjeta",
         "BotName": "Ime",
         "Config": "Konfiguracija",
         "Documentation": "Dokumentacija",
