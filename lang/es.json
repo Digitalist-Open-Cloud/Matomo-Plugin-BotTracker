@@ -1,6 +1,7 @@
 {
     "BotTracker": {
         "AddNewBots": "Añadir nuevos bots",
+        "Added": "añadido",
         "BotActive": "Activo",
         "BotCount": "Contador de visitas",
         "BotId": "ID del bot",
