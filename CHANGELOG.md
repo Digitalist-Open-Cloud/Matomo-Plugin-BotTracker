@@ -7,6 +7,16 @@ From version 5.x.x, major version reflects which Matomo version is supported.
 
 ## Unreleased
 
+## [6.0.0]
+
+### Changed
+
+- Compatible with Matomo 6 (`>=6.0.0-b1,<7.0.0-b1`). Matomo 5 is supported from the `5.x-dev` branch.
+- Requires PHP 8.1 or later, as Matomo 6 does.
+- The tests run against Matomo 6 on PHP 8.1 to 8.4.
+
+## Changes made before the 6.0.0 release
+
 ### Security
 
 - Reports and bot lists are only given to users with view access to the website they are for.
