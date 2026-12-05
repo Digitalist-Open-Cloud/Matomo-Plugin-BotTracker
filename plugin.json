@@ -1,6 +1,6 @@
 {
     "name": "BotTracker",
-    "version": "5.2.20",
+    "version": "6.0.0",
     "keywords": [
         "BotTracker"
     ],
@@ -19,7 +19,7 @@
         "source": "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-BotTracker"
     },
     "require": {
-        "php": ">=7.2.5",
-        "matomo": ">=5.0.0-stable,<6.0.0-b1"
+        "php": ">=8.1.0",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
     }
 }
