@@ -16,6 +16,7 @@ From version 5.x.x, major version reflects which Matomo version is supported.
 
 ### Changed
 
+- Requires Matomo 6 and PHP 8.1.
 - A bot needs a name and a keyword of at most 256 characters.
 - The reports read their numbers in one query per report.
 - `bottracker:delete-bot` reports when the bot does not exist.
